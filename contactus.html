@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us – Vidhya Vistar</title>
+    <meta name="description" content="Get in touch with Vidhya Vistar Edutech Solutions. Connect for collaborations, partnerships, and inquiries.">
+
+    <!-- Google Tag -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6CE85FMNB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-L6CE85FMNB');
+    </script>
+
+    <!-- Fonts & Tailwind -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300..900&family=Playfair+Display:wght@400..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            font-family: 'Playfair Display', serif;
+            background-color: #f5f5f5;
+            color: #082567;
+        }
+        .text-primary { color: #082567; }
+        .text-accent { color: #c7a239; }
+    </style>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        if (menuToggle && mobileMenu) {
+          menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+          });
+        }
+      });
+    </script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="fixed top-0 left-0 w-full z-50 bg-white">
+  <div class="bg-[#082567] text-white px-4 py-2 flex justify-between text-sm font-medium">
+    <div>VidhyaVistar Edutech Solutions Pvt Ltd</div>
+    <div class="flex gap-3">
+      <a class="text-[#c7a239]" href="mailto:hello@vidhyavistar.ai">hello@vidhyavistar.ai</a>
+      <span>|</span>
+      <a class="text-[#c7a239]" href="tel:+919591996666">+91 9591996666</a>
+    </div>
+  </div>
+
+  <header class="shadow-md px-6 py-4 bg-white relative">
+    <div class="flex justify-between items-center">
+      <h1 class="text-3xl font-bold">
+        <span class="text-[#c7a239]">V</span><span class="text-[#082567]">idhya </span>
+        <span class="text-[#c7a239]">V</span><span class="text-[#082567]">istar</span>
+      </h1>
+
+      <button class="block md:hidden" id="menuToggle">
+        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <nav class="hidden md:flex gap-6 text-lg text-primary font-medium">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="expertise.html">Our Expertise</a>
+        <a href="ecosystem.html">Ecosystem</a>
+        <a href="blog.html">AI Blog</a>
+        <a href="collaborations.html">Collaborations</a>
+        <a href="careers.html">Careers</a>
+        <a class="py-2 px-4 border border-[#c7a239] text-[#c7a239] rounded-md hover:bg-[#c7a239] hover:text-white" href="contactus.html">Contact</a>
+      </nav>
+    </div>
+
+    <div id="mobileMenu" class="hidden flex-col gap-4 bg-white shadow-md p-4 md:hidden">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="expertise.html">Our Expertise</a>
+      <a href="ecosystem.html">Ecosystem</a>
+      <a href="blog.html">AI Blog</a>
+      <a href="collaborations.html">Collaborations</a>
+      <a href="careers.html">Careers</a>
+      <a class="py-2 px-4 border border-[#c7a239] text-[#c7a239] rounded-md hover:bg-[#c7a239] hover:text-white" href="contactus.html">Contact</a>
+    </div>
+
+  </header>
+</div>
+
+
+<!-- CONTACT SECTION -->
+<section class="bg-white py-24 px-6 md:px-20 mt-32">
+  <div class="max-w-2xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-6">Get in Touch</h2>
+    <p class="text-gray-700 mb-10">
+      We'd love to hear from you. Reach out via email or phone.
+    </p>
+
+    <div class="bg-gray-50 p-6 rounded-xl shadow-md mb-10 text-left">
+      <p class="mb-2"><strong>Email:</strong> <a href="mailto:hello@vidhyavistar.ai" class="text-blue-600">hello@vidhyavistar.ai</a></p>
+      <p class="mb-2"><strong>Phone:</strong> +91 9591996666</p>
+      <p><strong>Location:</strong> Hyderabad, Telangana</p>
+    </div>
+
+    <p class="text-gray-600 text-sm">Contact form coming soon.</p>
+  </div>
+</section>
+
+<!-- Footer (Basic and Clean) -->
+<footer class="bg-gray-100 py-8 text-center text-gray-600 text-sm">
+  <div class="max-w-7xl mx-auto px-4">
+    <p>&copy; 2025 Vidhya Vistar. All rights reserved.</p>
+    <p>Made with ❤️ to transform education through technology.</p>
+  </div>
+</footer>
+</body>
+</html>
